@@ -67,7 +67,7 @@ YT-Research-Hub/
 - **Python** 3.13+
 - **Node.js** 20+
 - **Docker Desktop** (for PostgreSQL or full backend containerization)
-- *(Optional)* **YouTube Data API v3 Key** from Google Cloud Console (falls back to demo data if omitted)
+- **YouTube Data API v3 Key** from Google Cloud Console (falls back to demo data if omitted)
 
 ---
 
